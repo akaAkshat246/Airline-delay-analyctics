@@ -1,0 +1,6 @@
+origin_airport,destination_airport,scheduled_flights,cancelled_flights,cancellation_rate_pct,avg_arrival_delay_min,avg_departure_delay_min,valid_arrival_delay_flights,arrival_delay_15_rate_pct
+ASE,DFW,335,56.0,16.72,39.97,39.84,262.0,42.37
+JFK,EGE,110,3.0,2.73,38.01,46.98,105.0,31.43
+OAK,IAH,179,5.0,2.79,34.03,27.56,174.0,51.15
+ACY,DTW,147,2.0,1.36,30.9,37.39,145.0,41.38
+MSP,TTN,157,6.0,3.82,30.23,25.46,151.0,43.71

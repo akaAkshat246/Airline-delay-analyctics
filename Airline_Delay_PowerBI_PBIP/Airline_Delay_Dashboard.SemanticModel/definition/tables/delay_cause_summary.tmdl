@@ -1,0 +1,61 @@
+table 'delay_cause_summary'
+
+	column air_system_delay_minutes
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: air_system_delay_minutes
+
+	column security_delay_minutes
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: security_delay_minutes
+
+	column airline_delay_minutes
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: airline_delay_minutes
+
+	column late_aircraft_delay_minutes
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: late_aircraft_delay_minutes
+
+	column weather_delay_minutes
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: weather_delay_minutes
+
+	column rows_with_air_system_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: rows_with_air_system_delay
+
+	column rows_with_security_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: rows_with_security_delay
+
+	column rows_with_airline_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: rows_with_airline_delay
+
+	column rows_with_late_aircraft_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: rows_with_late_aircraft_delay
+
+	column rows_with_weather_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: rows_with_weather_delay
+
+	partition 'delay_cause_summary' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\delay_cause_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"air_system_delay_minutes", type number}, {"security_delay_minutes", type number}, {"airline_delay_minutes", type number}, {"late_aircraft_delay_minutes", type number}, {"weather_delay_minutes", type number}, {"rows_with_air_system_delay", type number}, {"rows_with_security_delay", type number}, {"rows_with_airline_delay", type number}, {"rows_with_late_aircraft_delay", type number}, {"rows_with_weather_delay", type number}})
+			in
+				ChangedTypes

@@ -1,0 +1,18 @@
+{
+  "name": "chart_cancel_by_airline",
+  "position": {
+    "x": 650,
+    "y": 225,
+    "z": 1000,
+    "height": 230,
+    "width": 610
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "title": "Cancellation Rate by Airline (%)",
+    "queryBinding": {
+      "entity": "airline_summary",
+      "property": "cancellation_rate_pct"
+    }
+  }
+}

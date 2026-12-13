@@ -1,0 +1,16 @@
+{
+  "name": "Airline Operations 2015",
+  "dataColors": [
+    "#1B365D",
+    "#2E6F9E",
+    "#D97706",
+    "#B91C1C",
+    "#0F766E",
+    "#64748B",
+    "#475569",
+    "#94A3B8"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1B365D"
+}

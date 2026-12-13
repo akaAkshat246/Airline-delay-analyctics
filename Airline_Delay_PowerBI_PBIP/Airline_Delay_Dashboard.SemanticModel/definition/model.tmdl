@@ -1,0 +1,18 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+
+ref table 'airline_dimension'
+ref table 'airport_dimension'
+ref table 'airline_summary'
+ref table 'airline_month_summary'
+ref table 'monthly_summary'
+ref table 'airport_summary'
+ref table 'origin_airport_month_summary'
+ref table 'destination_airport_month_summary'
+ref table 'route_summary'
+ref table 'top_5_worst_routes'
+ref table 'cancellation_reason_summary'
+ref table 'delay_cause_summary'
+ref table 'flight_detail_sample'

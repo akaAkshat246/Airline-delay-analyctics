@@ -1,0 +1,18 @@
+{
+  "name": "table_flight_sample",
+  "position": {
+    "x": 20,
+    "y": 400,
+    "z": 1000,
+    "height": 300,
+    "width": 1240
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "title": "Flight Detail Sample (100k Drill-Through Only)",
+    "queryBinding": {
+      "entity": "flight_detail_sample",
+      "property": "flight_date"
+    }
+  }
+}

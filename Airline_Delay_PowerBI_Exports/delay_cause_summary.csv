@@ -1,0 +1,2 @@
+air_system_delay_minutes,security_delay_minutes,airline_delay_minutes,late_aircraft_delay_minutes,weather_delay_minutes,rows_with_air_system_delay,rows_with_security_delay,rows_with_airline_delay,rows_with_late_aircraft_delay,rows_with_weather_delay
+14335762.0,80985.0,20172956.0,24961931.0,3100233.0,1063439.0,1063439.0,1063439.0,1063439.0,1063439.0

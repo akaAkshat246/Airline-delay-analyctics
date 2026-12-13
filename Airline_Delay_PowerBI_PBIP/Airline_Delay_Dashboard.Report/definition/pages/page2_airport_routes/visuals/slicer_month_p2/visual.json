@@ -1,0 +1,18 @@
+{
+  "name": "slicer_month_p2",
+  "position": {
+    "x": 610,
+    "y": 20,
+    "z": 1000,
+    "height": 65,
+    "width": 240
+  },
+  "visual": {
+    "visualType": "slicer",
+    "title": "Month Slicer",
+    "queryBinding": {
+      "entity": "origin_airport_month_summary",
+      "property": "month"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+table 'cancellation_reason_summary'
+
+	column cancellation_reason_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cancellation_reason_code
+
+	column cancelled_flights
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: cancelled_flights
+
+	column cancellation_reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cancellation_reason
+
+	partition 'cancellation_reason_summary' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\cancellation_reason_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"cancellation_reason_code", type text}, {"cancelled_flights", Int64.Type}, {"cancellation_reason", type text}})
+			in
+				ChangedTypes

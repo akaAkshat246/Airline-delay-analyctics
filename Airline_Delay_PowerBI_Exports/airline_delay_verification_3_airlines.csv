@@ -1,0 +1,4 @@
+airline_code,valid_non_cancelled_flights,manual_sum_delay_minutes,manual_average_delay_minutes,aggregated_average_delay_minutes,difference_minutes,matches_within_0_01_min
+WN,1242403,5435468.0,4.3749636792570525,4.37,0.0049636792570524335,True
+DL,870275,162527.0,0.18675361236390797,0.19,-0.0032463876360920296,True
+AA,712935,2460604.0,3.4513721447256764,3.45,0.0013721447256762609,True

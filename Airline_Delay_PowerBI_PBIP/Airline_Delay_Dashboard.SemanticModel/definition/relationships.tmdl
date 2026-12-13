@@ -1,0 +1,20 @@
+relationship rel_airline_dim_summary
+	fromColumn: 'airline_summary'.airline_code
+	toColumn: 'airline_dimension'.airline_code
+
+relationship rel_airline_dim_month
+	fromColumn: 'airline_month_summary'.airline_code
+	toColumn: 'airline_dimension'.airline_code
+
+relationship rel_airport_dim_summary
+	fromColumn: 'airport_summary'.airport_code
+	toColumn: 'airport_dimension'.airport_code
+
+relationship rel_airport_dim_origin_month
+	fromColumn: 'origin_airport_month_summary'.airport_code
+	toColumn: 'airport_dimension'.airport_code
+
+relationship rel_airport_dim_dest_month
+	isActive: false
+	fromColumn: 'destination_airport_month_summary'.airport_code
+	toColumn: 'airport_dimension'.airport_code

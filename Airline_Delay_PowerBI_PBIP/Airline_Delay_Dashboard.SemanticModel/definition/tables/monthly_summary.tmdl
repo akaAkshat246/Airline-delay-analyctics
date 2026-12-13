@@ -1,0 +1,61 @@
+table 'monthly_summary'
+
+	column year
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: month
+
+	column total_flights
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: total_flights
+
+	column cancelled_flights
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: cancelled_flights
+
+	column cancellation_rate_pct
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: cancellation_rate_pct
+
+	column avg_departure_delay_min
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: avg_departure_delay_min
+
+	column avg_arrival_delay_min
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: avg_arrival_delay_min
+
+	column valid_departure_delay_flights
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: valid_departure_delay_flights
+
+	column valid_arrival_delay_flights
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: valid_arrival_delay_flights
+
+	column arrival_delay_15_rate_pct
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: arrival_delay_15_rate_pct
+
+	partition 'monthly_summary' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\monthly_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"year", Int64.Type}, {"month", Int64.Type}, {"total_flights", Int64.Type}, {"cancelled_flights", type number}, {"cancellation_rate_pct", type number}, {"avg_departure_delay_min", type number}, {"avg_arrival_delay_min", type number}, {"valid_departure_delay_flights", type number}, {"valid_arrival_delay_flights", type number}, {"arrival_delay_15_rate_pct", type number}})
+			in
+				ChangedTypes

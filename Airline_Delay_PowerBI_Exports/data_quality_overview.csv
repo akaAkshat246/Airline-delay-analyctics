@@ -1,0 +1,2 @@
+total_flights,first_flight_date,last_flight_date,airline_count,origin_airport_count,destination_airport_count,cancelled_flights,diverted_flights,early_arrivals,early_departures,cancelled_without_actual_times,noncancelled_missing_arrival_delay,duplicate_business_keys
+5819079,2015-01-01,2015-12-31,14,628,629,89884.0,15187.0,3500899.0,3277948.0,89884.0,15187.0,0

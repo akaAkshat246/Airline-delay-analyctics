@@ -1,0 +1,21 @@
+table 'airport_dimension'
+
+	column airport_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: airport_code
+
+	column airport_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: airport_name
+
+	partition 'airport_dimension' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\airport_dimension.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"airport_code", type text}, {"airport_name", type text}})
+			in
+				ChangedTypes

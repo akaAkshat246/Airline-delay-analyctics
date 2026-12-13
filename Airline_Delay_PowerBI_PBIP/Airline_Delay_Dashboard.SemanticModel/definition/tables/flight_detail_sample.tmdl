@@ -1,0 +1,106 @@
+table 'flight_detail_sample'
+
+	column flight_date
+		dataType: string
+		summarizeBy: none
+		sourceColumn: flight_date
+
+	column year
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: month
+
+	column day
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: day
+
+	column day_of_week
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: day_of_week
+
+	column airline_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: airline_code
+
+	column flight_number
+		dataType: string
+		summarizeBy: none
+		sourceColumn: flight_number
+
+	column origin_airport
+		dataType: string
+		summarizeBy: none
+		sourceColumn: origin_airport
+
+	column destination_airport
+		dataType: string
+		summarizeBy: none
+		sourceColumn: destination_airport
+
+	column scheduled_departure
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: scheduled_departure
+
+	column departure_time
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: departure_time
+
+	column departure_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: departure_delay
+
+	column scheduled_arrival
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: scheduled_arrival
+
+	column arrival_time
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: arrival_time
+
+	column arrival_delay
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: arrival_delay
+
+	column cancelled
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: cancelled
+
+	column diverted
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: diverted
+
+	column cancellation_reason
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cancellation_reason
+
+	column distance
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: distance
+
+	partition 'flight_detail_sample' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\flight_detail_sample.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"flight_date", type text}, {"year", Int64.Type}, {"month", Int64.Type}, {"day", Int64.Type}, {"day_of_week", Int64.Type}, {"airline_code", type text}, {"flight_number", type text}, {"origin_airport", type text}, {"destination_airport", type text}, {"scheduled_departure", type number}, {"departure_time", type number}, {"departure_delay", type number}, {"scheduled_arrival", type number}, {"arrival_time", type number}, {"arrival_delay", type number}, {"cancelled", type number}, {"diverted", type number}, {"cancellation_reason", type text}, {"distance", type number}})
+			in
+				ChangedTypes

@@ -1,0 +1,18 @@
+{
+  "name": "chart_cancel_reasons",
+  "position": {
+    "x": 20,
+    "y": 145,
+    "z": 1000,
+    "height": 240,
+    "width": 610
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "title": "Cancelled Flights by Reason",
+    "queryBinding": {
+      "entity": "cancellation_reason_summary",
+      "property": "cancelled_flights"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+table 'airline_month_summary'
+
+	/// Total scheduled domestic flights across selected carriers and months
+	measure 'Total Flights' = SUM('airline_month_summary'[total_flights])
+		formatString: #,##0
+
+	/// Total cancelled flights across selected carriers and months
+	measure 'Cancelled Flights' = SUM('airline_month_summary'[cancelled_flights])
+		formatString: #,##0
+
+	/// Share of scheduled flights cancelled
+	measure 'Cancellation Rate' = DIVIDE([Cancelled Flights], [Total Flights], 0)
+		formatString: 0.00%
+
+	/// Unweighted average of monthly airline arrival delays (use Weighted Arrival Delay for exact fleet average)
+	measure 'Average Arrival Delay' = AVERAGE('airline_month_summary'[avg_arrival_delay_min])
+		formatString: 0.00" min"
+
+	/// Unweighted average of monthly airline departure delays (use Weighted Departure Delay for exact fleet average)
+	measure 'Average Departure Delay' = AVERAGE('airline_month_summary'[avg_departure_delay_min])
+		formatString: 0.00" min"
+
+	/// Exact flight-weighted arrival delay using valid non-cancelled flight counts in airline_summary
+	measure 'Weighted Arrival Delay' = ```
+		DIVIDE(
+			SUMX(
+				'airline_summary',
+				'airline_summary'[avg_arrival_delay_min] * 'airline_summary'[valid_arrival_delay_flights]
+			),
+			SUM('airline_summary'[valid_arrival_delay_flights])
+		)
+		```
+		formatString: 0.00" min"
+
+	/// Exact flight-weighted departure delay using valid non-cancelled flight counts in airline_summary
+	measure 'Weighted Departure Delay' = ```
+		DIVIDE(
+			SUMX(
+				'airline_summary',
+				'airline_summary'[avg_departure_delay_min] * 'airline_summary'[valid_departure_delay_flights]
+			),
+			SUM('airline_summary'[valid_departure_delay_flights])
+		)
+		```
+		formatString: 0.00" min"
+
+	/// Total diverted flights across selected carriers
+	measure 'Total Diversions' = SUM('airline_summary'[diverted_flights])
+		formatString: #,##0
+
+	/// Qualifying route pairs (>= 100 scheduled flights)
+	measure 'Route Count' = COUNTROWS('route_summary')
+		formatString: #,##0
+
+	/// Highest route-level average arrival delay
+	measure 'Worst Route Delay' = MAX('route_summary'[avg_arrival_delay_min])
+		formatString: 0.00" min"
+
+	column airline_code
+		dataType: string
+		summarizeBy: none
+		sourceColumn: airline_code
+
+	column year
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: year
+
+	column month
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: month
+
+	column total_flights
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: total_flights
+
+	column cancelled_flights
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: cancelled_flights
+
+	column cancellation_rate_pct
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: cancellation_rate_pct
+
+	column avg_departure_delay_min
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: avg_departure_delay_min
+
+	column avg_arrival_delay_min
+		dataType: double
+		summarizeBy: sum
+		sourceColumn: avg_arrival_delay_min
+
+	column airline_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: airline_name
+
+	partition 'airline_month_summary' = m
+		mode: import
+		source =
+			let
+				Source = Csv.Document(File.Contents(CsvFolderPath & "\airline_month_summary.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				ChangedTypes = Table.TransformColumnTypes(PromotedHeaders, {{"airline_code", type text}, {"year", Int64.Type}, {"month", Int64.Type}, {"total_flights", Int64.Type}, {"cancelled_flights", type number}, {"cancellation_rate_pct", type number}, {"avg_departure_delay_min", type number}, {"avg_arrival_delay_min", type number}, {"airline_name", type text}})
+			in
+				ChangedTypes

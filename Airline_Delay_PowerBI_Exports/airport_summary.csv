@@ -1,0 +1,629 @@
+airport_code,departures,cancelled_departures,cancellation_rate_pct,avg_departure_delay_min,airport_name
+LGA,99605,4531.0,4.55,13.18,LaGuardia Airport (Marine Air Terminal)
+DFW,239551,6254.0,2.61,11.44,Dallas/Fort Worth International Airport
+OAK,42316,573.0,1.35,9.54,Oakland International Airport
+SEA,110899,450.0,0.41,6.79,Seattle-Tacoma International Airport
+OMA,16753,263.0,1.57,7.8,Eppley Airfield
+ROC,7448,185.0,2.48,7.8,Greater Rochester International Airport
+JFK,93811,1922.0,2.05,12.09,John F. Kennedy International Airport (New York International Airport)
+LIH,10545,44.0,0.42,0.55,Lihue Airport
+FLL,73624,794.0,1.08,10.7,Fort Lauderdale-Hollywood International Airport
+JAX,18038,211.0,1.17,8.55,Jacksonville International Airport
+LAS,133181,936.0,0.7,10.94,McCarran International Airport
+MDW,80886,1959.0,2.42,12.82,Chicago Midway International Airport
+PHX,146815,902.0,0.61,8.65,Phoenix Sky Harbor International Airport
+PSP,8987,101.0,1.12,7.97,Palm Springs International Airport
+ITO,5723,12.0,0.21,-0.86,Hilo International Airport
+RDU,31896,741.0,2.32,9.72,Raleigh-Durham International Airport
+PHL,66021,1074.0,1.63,10.4,Philadelphia International Airport
+SAT,29788,331.0,1.11,7.59,San Antonio International Airport
+DSM,8385,255.0,3.04,10.37,Des Moines International Airport
+CVG,20031,508.0,2.54,9.42,Cincinnati/Northern Kentucky International Airport
+BUR,18889,315.0,1.67,6.03,Bob Hope Airport (Hollywood Burbank Airport)
+MKG,667,49.0,7.35,8.56,Muskegon County Airport
+RIC,15355,423.0,2.75,10.27,Richmond International Airport
+BNA,47580,1066.0,2.24,9.75,Nashville International Airport
+DTW,108500,1270.0,1.17,9.13,Detroit Metropolitan Airport
+MCI,38665,443.0,1.15,8.42,Kansas City International Airport
+SYR,5608,146.0,2.6,6.32,Syracuse Hancock International Airport
+SJU,24656,191.0,0.77,10.13,Luis Muñoz Marín International Airport
+MIA,69341,783.0,1.13,12.5,Miami International Airport
+HOU,52042,774.0,1.49,12.12,William P. Hobby Airport
+OKC,16144,300.0,1.86,8.67,Will Rogers World Airport
+RSW,27350,326.0,1.19,8.76,Southwest Florida International Airport
+CRP,4888,151.0,3.09,7.85,Corpus Christi International Airport
+TUL,13970,231.0,1.65,7.64,Tulsa International Airport
+ELP,11972,132.0,1.1,7.84,El Paso International Airport
+GSP,6542,138.0,2.11,7.18,Greenville-Spartanburg International Airport
+CHS,11817,234.0,1.98,8.48,Charleston International Airport/Charleston AFB
+ONT,17978,182.0,1.01,8.33,Ontario International Airport
+JNU,4094,49.0,1.2,4.22,Juneau International Airport
+ANC,16005,124.0,0.77,3.39,Ted Stevens Anchorage International Airport
+LIT,10422,267.0,2.56,9.53,Bill and Hillary Clinton National Airport (Adams Field)
+DAY,8676,291.0,3.35,7.5,James M. Cox Dayton International Airport
+FWA,5261,171.0,3.25,9.48,Fort Wayne International Airport
+KOA,11114,40.0,0.36,1.43,Kona International Airport at Keahole
+LGB,8777,60.0,0.68,7.15,Long Beach Airport (Daugherty Field)
+OME,663,27.0,4.07,5.54,Nome Airport
+BIS,3453,60.0,1.74,7.09,Bismarck Municipal Airport
+CLD,641,13.0,2.03,5.35,McClellan-Palomar Airport
+RHI,954,15.0,1.57,2.6,Rhinelander-Oneida County Airport
+HIB,898,20.0,2.23,1.29,Range Regional Airport (Chisholm-Hibbing Airport)
+JMS,812,59.0,7.27,4.0,Jamestown Regional Airport
+IAG,322,10.0,3.11,5.4,Niagara Falls International Airport
+PSE,749,11.0,1.47,2.73,Mercedita Airport
+GEG,9505,49.0,0.52,4.93,Spokane International Airport
+FAR,5693,111.0,1.95,7.08,Hector International Airport
+BJI,667,3.0,0.45,5.43,Bemidji Regional Airport
+DLH,1719,52.0,3.03,8.4,Duluth International Airport
+MFE,3411,111.0,3.25,7.02,McAllen-Miller International Airport (McAllen Miller International)
+DIK,938,17.0,1.81,1.21,Dickinson Theodore Roosevelt Regional Airport
+GCC,997,11.0,1.1,1.48,Gillette-Campbell County Airport
+HRL,3079,43.0,1.4,3.45,Valley International Airport
+VPS,4868,99.0,2.03,9.65,Destin-Fort Walton Beach Airport/Eglin AFB
+GSO,6737,256.0,3.8,9.87,Piedmont Triad International Airport
+SGF,6236,174.0,2.79,10.59,Springfield-Branson National Airport
+LWS,588,0.0,0.0,-2.98,Lewiston-Nez Perce County Airport
+BTR,7166,163.0,2.27,10.96,Baton Rouge Metropolitan Airport
+HSV,4519,83.0,1.84,7.67,Huntsville International Airport
+TLH,3194,42.0,1.31,7.3,Tallahassee International Airport
+EUG,3632,67.0,1.84,7.16,Eugene Airport (Mahlon Sweet Field)
+ESC,573,17.0,2.97,7.23,Delta County Airport
+ATW,2848,83.0,2.91,5.67,Appleton International Airport
+MSO,2077,19.0,0.91,1.78,Missoula International Airport
+MFR,2476,39.0,1.58,7.5,Rogue Valley International Airport
+AEX,3146,86.0,2.73,9.1,Alexandria International Airport
+BTV,2978,89.0,2.99,9.54,Burlington International Airport
+AZO,1845,102.0,5.53,3.49,Kalamazoo/Battle Creek International Airport
+FNT,4746,109.0,2.3,4.39,Bishop International Airport
+XNA,9283,296.0,3.19,11.83,Northwest Arkansas Regional Airport
+ABI,2329,97.0,4.16,5.74,Abilene Regional Airport
+BFL,2637,42.0,1.59,5.81,Meadows Field
+TYR,2300,100.0,4.35,6.98,Tyler Pounds Regional Airport
+EWN,575,8.0,1.39,5.41,Coastal Carolina Regional Airport (Craven County Regional)
+PIA,4664,155.0,3.32,7.95,General Wayne A. Downing Peoria International Airport
+ICT,8096,195.0,2.41,9.79,Wichita Dwight D. Eisenhower National Airport (Wichita Mid-Continent Airport)
+MHK,1634,68.0,4.16,4.02,Manhattan Regional Airport
+ISP,4392,135.0,3.07,10.19,Long Island MacArthur Airport
+PNS,6534,108.0,1.65,7.53,Pensacola International Airport (Pensacola Gulf Coast Regional Airport)
+FAY,1633,15.0,0.92,9.57,Fayetteville Regional Airport
+ECP,4169,20.0,0.48,5.87,Northwest Florida Beaches International Airport
+JAN,7097,170.0,2.4,7.0,Jackson-Evers International Airport
+LAN,1849,47.0,2.54,7.11,Capital Region International Airport ( Lansing Capital City)
+BMI,2730,104.0,3.81,6.66,Central Illinois Regional Airport at Bloomington-Normal
+ILM,1860,16.0,0.86,5.97,Wilmington International Airport
+JLN,666,33.0,4.95,8.7,Joplin Regional Airport
+MOT,1850,27.0,1.46,4.95,Minot International Airport
+EAU,668,33.0,4.94,9.29,Chippewa Valley Regional Airport
+IMT,620,11.0,1.77,2.58,Ford Airport
+CMX,668,45.0,6.74,6.64,Houghton County Memorial Airport
+SPI,1587,65.0,4.1,9.54,Abraham Lincoln Capital Airport
+MTJ,1001,29.0,2.9,5.26,Montrose Regional Airport
+SJT,1628,77.0,4.73,7.38,San Angelo Regional Airport (Mathis Field)
+EKO,531,14.0,2.64,-3.77,Elko Regional Airport
+FSM,1971,58.0,2.94,6.84,Fort Smith Regional Airport
+SPS,1234,61.0,4.94,7.54,Wichita Falls Municipal Airport/Sheppard AFB
+COS,6881,116.0,1.69,9.22,City of Colorado Springs Municipal Airport
+SCE,911,25.0,2.74,8.64,University Park Airport
+CHO,2204,100.0,4.54,12.69,Charlottesville-Albemarle Airport
+LAR,581,24.0,4.13,3.09,Laramie Regional Airport
+LAW,1331,94.0,7.06,7.28,Lawton-Fort Sill Regional Airport
+MLB,1332,5.0,0.38,8.79,Melbourne International Airport
+LBB,4637,162.0,3.49,7.5,Lubbock Preston Smith International Airport
+PIB,573,7.0,1.22,7.59,Hattiesburg-Laurel Regional Airport
+PHF,1263,27.0,2.14,11.17,Newport News/Williamsburg International Airport
+DBQ,928,58.0,6.25,4.83,Dubuque Regional Airport
+SBN,4454,101.0,2.27,11.15,South Bend International Airport (South Bend Regional)
+CIU,613,16.0,2.61,10.75,Chippewa County International Airport
+TWF,815,9.0,1.1,-0.89,Magic Valley Regional Airport (Joslin Field)
+ACV,1320,51.0,3.86,12.04,Arcata Airport
+BTM,667,19.0,2.85,0.67,Bert Mooney Airport
+GTR,927,14.0,1.51,7.28,Golden Triangle Regional Airport
+CRW,2385,59.0,2.47,11.48,Yeager Airport
+HOB,571,23.0,4.03,5.33,Lea County Regional Airport
+ALO,617,35.0,5.67,5.54,Waterloo Regional Airport
+DVL,525,46.0,8.76,6.0,Devils Lake Regional Airport
+ROW,974,55.0,5.65,7.74,Roswell International Air Center
+TOL,962,65.0,6.76,3.89,Toledo Express Airport
+VEL,206,6.0,2.91,-3.74,Valdez Airport
+RST,2054,79.0,3.85,7.27,Rochester International Airport
+LSE,1645,63.0,3.83,5.11,La Crosse Regional Airport
+BPT,973,63.0,6.47,17.04,Jack Brooks Regional Airport (Southeast Texas Regional)
+LCH,1860,56.0,3.01,2.86,Lake Charles Regional Airport
+GUM,334,3.0,0.9,16.48,Guam International Airport
+TVC,2756,92.0,3.34,5.16,Cherry Capital Airport
+GCK,663,25.0,3.77,6.13,Garden City Regional Airport
+IDA,2247,19.0,0.85,0.69,Idaho Falls Regional Airport
+CEC,190,16.0,8.42,17.41,Del Norte County Airport (Jack McNamara Field)
+BQK,878,9.0,1.03,8.14,Brunswick Golden Isles Airport
+OTZ,663,22.0,3.32,4.75,Ralph Wien Memorial Airport
+PUB,264,11.0,4.17,1.89,Pueblo Memorial Airport
+UST,155,11.0,7.1,16.37,Northeast Florida Regional Airport (St. Augustine Airport)
+APN,573,26.0,4.54,4.96,Alpena County Regional Airport
+WRG,664,11.0,1.66,3.09,Wrangell Airport
+SAF,1504,60.0,3.99,9.56,Santa Fe Municipal Airport
+GGG,643,28.0,4.35,8.13,East Texas Regional Airport
+PSG,664,9.0,1.36,4.51,Petersburg James A. Johnson Airport
+OTH,275,10.0,3.64,17.78,Southwest Oregon Regional Airport (North Bend Municipal)
+SWF,695,12.0,1.73,10.25,Stewart International Airport
+GFK,717,3.0,0.42,3.04,Grand Forks International Airport
+ADQ,460,23.0,5.0,0.41,Kodiak Airport
+BGM,262,3.0,1.15,10.61,Greater Binghamton Airport
+BGR,366,3.0,0.82,5.89,Bangor International Airport
+ITH,34,4.0,11.76,14.63,Ithaca Tompkins Regional Airport
+ACK,492,6.0,1.22,16.39,Nantucket Memorial Airport
+MVY,205,0.0,0.0,25.91,Martha's Vineyard Airport
+WYS,208,0.0,0.0,1.38,Westerly State Airport
+AKN,63,0.0,0.0,2.68,King Salmon Airport
+GST,77,1.0,1.3,17.17,Gustavus Airport
+HYA,83,1.0,1.2,23.18,Barnstable Municipal Airport
+14747,10388,19.0,0.18,3.74,14747
+14771,14170,56.0,0.4,6.32,14771
+12892,17728,75.0,0.42,5.26,12892
+14107,12921,17.0,0.13,4.62,14107
+11630,177,1.0,0.56,-2.87,11630
+14254,62,2.0,3.23,-1.95,14254
+10627,339,1.0,0.29,1.27,10627
+11982,371,10.0,2.7,0.89,11982
+14683,2624,20.0,0.76,5.01,14683
+11111,123,0.0,0.0,5.93,11111
+10693,4477,21.0,0.47,5.94,10693
+12191,4718,26.0,0.55,8.5,12191
+15370,1319,7.0,0.53,2.55,15370
+13891,1742,6.0,0.34,5.44,13891
+15376,1311,10.0,0.76,3.33,15376
+11278,6819,49.0,0.72,4.68,11278
+13204,9047,27.0,0.3,4.8,13204
+11637,527,3.0,0.57,3.02,11637
+14842,149,5.0,3.36,4.07,14842
+10155,148,7.0,4.73,-4.12,10155
+11057,9572,21.0,0.22,4.68,11057
+13931,914,1.0,0.11,4.42,13931
+10821,8022,20.0,0.25,8.17,10821
+10631,62,0.0,0.0,-0.29,10631
+13158,600,8.0,1.33,6.64,13158
+11447,49,0.0,0.0,-1.63,11447
+14057,4550,6.0,0.13,1.48,14057
+15411,227,4.0,1.76,1.3,15411
+10994,1207,2.0,0.17,6.46,10994
+12451,1712,7.0,0.41,2.96,12451
+14960,122,4.0,3.28,4.6,14960
+14685,661,3.0,0.45,6.47,14685
+10257,734,1.0,0.14,1.64,10257
+13796,4016,20.0,0.5,4.83,13796
+13232,7617,7.0,0.09,4.91,13232
+13296,577,3.0,0.52,6.67,13296
+14570,1144,4.0,0.35,4.57,14570
+14524,1647,13.0,0.79,4.73,14524
+10713,1160,3.0,0.26,6.2,10713
+10208,223,0.0,0.0,0.54,10208
+10136,201,7.0,3.48,4.06,10136
+11603,328,2.0,0.61,4.11,11603
+11471,62,0.0,0.0,11.5,11471
+11315,61,0.0,0.0,3.7,11315
+13264,243,3.0,1.23,1.63,13264
+12896,436,4.0,0.92,10.45,12896
+14307,1098,6.0,0.55,4.09,14307
+11721,413,1.0,0.24,-0.87,11721
+10185,282,4.0,1.42,3.51,10185
+13277,309,3.0,0.97,3.62,13277
+11203,145,0.0,0.0,-2.72,11203
+13342,2642,8.0,0.3,2.47,13342
+12156,141,0.0,0.0,0.64,12156
+14952,150,1.0,0.67,2.79,14952
+11042,3224,19.0,0.59,3.91,11042
+15096,640,5.0,0.78,2.91,15096
+11423,710,5.0,0.7,4.65,11423
+12339,2373,8.0,0.34,3.96,12339
+14027,1742,6.0,0.34,5.27,14027
+13244,1520,8.0,0.53,2.78,13244
+11267,753,6.0,0.8,2.88,11267
+10868,434,20.0,4.61,8.06,10868
+13486,171,0.0,0.0,-1.12,13486
+13476,241,8.0,3.32,4.23,13476
+12945,587,3.0,0.51,0.57,12945
+15607,88,0.0,0.0,7.06,15607
+10529,1714,6.0,0.35,2.13,10529
+14635,1766,6.0,0.34,2.03,14635
+10785,348,3.0,0.86,5.84,10785
+11996,631,3.0,0.48,2.06,11996
+10874,491,2.0,0.41,3.25,10874
+13367,308,2.0,0.65,0.13,13367
+10146,87,0.0,0.0,8.67,10146
+11973,304,6.0,1.97,2.72,11973
+12323,215,1.0,0.47,0.94,12323
+10135,239,0.0,0.0,9.37,10135
+11003,532,3.0,0.56,2.41,11003
+11577,57,0.0,0.0,-4.32,11577
+15356,277,0.0,0.0,3.55,15356
+10279,307,3.0,0.98,4.08,10279
+14321,477,2.0,0.42,6.0,14321
+14843,1868,5.0,0.27,5.71,14843
+11638,656,3.0,0.46,4.5,11638
+11481,376,0.0,0.0,1.65,11481
+10434,113,0.0,0.0,7.45,10434
+14730,843,1.0,0.12,2.95,14730
+15323,159,0.0,0.0,6.23,15323
+14252,210,0.0,0.0,3.16,14252
+10849,335,1.0,0.3,-2.83,10849
+14193,478,4.0,0.84,2.96,14193
+11641,150,0.0,0.0,3.66,11641
+13422,437,7.0,1.6,4.24,13422
+11612,399,2.0,0.5,6.87,11612
+13290,151,1.0,0.66,-1.55,13290
+10685,238,0.0,0.0,-1.42,10685
+13377,279,4.0,1.43,3.63,13377
+11122,138,1.0,0.72,-2.31,11122
+11865,88,0.0,0.0,5.64,11865
+14905,62,1.0,1.61,4.72,14905
+11587,53,1.0,1.89,9.52,11587
+14457,236,3.0,1.27,7.26,14457
+12343,53,1.0,1.89,4.17,12343
+12003,190,0.0,0.0,-1.62,12003
+15295,88,0.0,0.0,-3.77,15295
+11525,53,0.0,0.0,-5.51,11525
+14262,673,0.0,0.0,5.32,14262
+12888,53,1.0,1.89,0.37,12888
+12391,366,0.0,0.0,8.77,12391
+11648,123,0.0,0.0,-6.08,11648
+13830,1823,9.0,0.49,2.17,13830
+15412,629,6.0,0.95,3.83,15412
+10731,85,0.0,0.0,8.86,10731
+14679,6209,19.0,0.31,3.76,14679
+14831,3481,18.0,0.52,3.6,14831
+13433,218,1.0,0.46,-2.2,13433
+12982,881,1.0,0.11,0.97,12982
+11867,62,2.0,3.23,-2.53,11867
+14698,250,4.0,1.6,6.04,14698
+11537,195,0.0,0.0,0.22,11537
+15389,87,0.0,0.0,-0.9,15389
+12402,503,0.0,0.0,-1.93,12402
+11337,223,1.0,0.45,3.02,11337
+13360,116,0.0,0.0,4.77,13360
+10728,87,2.0,2.3,1.08,10728
+11067,206,0.0,0.0,-1.6,11067
+11921,271,1.0,0.37,5.91,11921
+11013,57,0.0,0.0,3.11,11013
+12511,58,0.0,0.0,-6.69,12511
+12177,53,0.0,0.0,-0.11,12177
+12523,336,6.0,1.79,4.94,12523
+13577,507,1.0,0.2,4.43,13577
+15041,62,2.0,3.23,-0.92,15041
+14109,53,1.0,1.89,2.6,14109
+10800,1768,13.0,0.74,2.59,10800
+12441,158,0.0,0.0,2.36,12441
+16218,177,0.0,0.0,0.05,16218
+11503,4,0.0,0.0,-8.5,11503
+10739,53,0.0,0.0,4.89,10739
+14574,223,0.0,0.0,-0.6,14574
+14711,62,0.0,0.0,-3.77,14711
+12280,201,0.0,0.0,1.15,12280
+13241,84,1.0,1.19,10.08,13241
+14674,93,4.0,4.3,10.38,14674
+10551,84,0.0,0.0,0.57,10551
+12819,186,4.0,2.15,2.7,12819
+13459,26,0.0,0.0,1.96,13459
+10372,59,1.0,1.69,2.9,10372
+10918,53,0.0,0.0,-4.89,10918
+14709,81,1.0,1.23,-2.6,14709
+11905,59,2.0,3.39,7.65,11905
+14256,62,2.0,3.23,6.65,14256
+12094,20,0.0,0.0,-4.2,12094
+13873,62,4.0,6.45,9.22,13873
+13964,36,4.0,11.11,28.84,13964
+15027,68,0.0,0.0,8.66,15027
+10165,9,0.0,0.0,17.56,10165
+14025,13,0.0,0.0,17.54,14025
+13502,6,0.0,0.0,-5.67,13502
+SAN,70207,785.0,1.12,8.34,San Diego International Airport (Lindbergh Field)
+MSN,9135,284.0,3.11,5.5,Dane County Regional Airport
+ORD,285884,8548.0,2.99,14.07,Chicago O'Hare International Airport
+IAH,146622,2130.0,1.45,11.52,George Bush Intercontinental Airport
+ATL,346836,2557.0,0.74,9.33,Hartsfield-Jackson Atlanta International Airport
+SFO,148008,2148.0,1.45,11.17,San Francisco International Airport
+MSP,112117,808.0,0.72,7.24,Minneapolis-Saint Paul International Airport
+CLE,34589,734.0,2.12,8.47,Cleveland Hopkins International Airport
+BDL,18799,362.0,1.93,7.61,Bradley International Airport
+STL,46963,647.0,1.38,9.57,St. Louis International Airport at Lambert Field
+AUS,42067,578.0,1.37,10.2,Austin-Bergstrom International Airport
+TPA,63906,624.0,0.98,10.18,Tampa International Airport
+IAD,34305,555.0,1.62,12.67,Washington Dulles International Airport
+DEN,196055,2123.0,1.08,11.81,Denver International Airport
+SDF,10204,231.0,2.26,8.86,Louisville International Airport (Standiford Field)
+EWR,101772,3110.0,3.06,13.58,Newark Liberty International Airport
+SNA,37187,386.0,1.04,6.54,John Wayne Airport (Orange County Airport)
+BOS,107847,2654.0,2.46,9.57,Gen. Edward Lawrence Logan International Airport
+PBI,22573,354.0,1.57,12.3,Palm Beach International Airport
+DCA,73794,2027.0,2.75,7.97,Ronald Reagan Washington National Airport
+BOI,11655,101.0,0.87,8.64,Boise Airport (Boise Air Terminal)
+IND,25558,441.0,1.73,8.18,Indianapolis International Airport
+LAX,194673,2164.0,1.11,10.65,Los Angeles International Airport
+MAF,7527,251.0,3.33,6.99,Midland International Airport
+DAL,59699,850.0,1.42,12.0,Dallas Love Field
+SJC,38200,438.0,1.15,7.38,Norman Y. Mineta San José International Airport
+MCO,110982,1118.0,1.01,12.03,Orlando International Airport
+HNL,43172,174.0,0.4,2.65,Honolulu International Airport
+CLT,100324,1081.0,1.08,8.41,Charlotte Douglas International Airport
+CID,6832,224.0,3.28,9.79,The Eastern Iowa Airport
+MKE,29825,577.0,1.93,7.72,General Mitchell International Airport
+SLC,97210,395.0,0.41,4.76,Salt Lake City International Airport
+SMF,37212,358.0,0.96,8.04,Sacramento International Airport
+MSY,38804,411.0,1.06,8.69,Louis Armstrong New Orleans International Airport
+PIT,24118,388.0,1.61,6.53,Pittsburgh International Airport
+PDX,47085,212.0,0.45,5.39,Portland International Airport
+TYS,6963,172.0,2.47,10.65,McGhee Tyson Airport
+GRK,4033,156.0,3.87,6.25,Killeen-Fort Hood Regional Airport
+SBA,6017,127.0,2.11,6.48,Santa Barbara Municipal Airport (Santa Barbara Airport)
+BWI,86079,1533.0,1.78,13.31,Baltimore-Washington International Airport
+CMH,24187,538.0,2.22,9.59,Port Columbus International Airport
+TUS,15117,154.0,1.02,5.82,Tucson International Airport
+MEM,14770,345.0,2.34,8.9,Memphis International Airport
+ABQ,19192,212.0,1.1,8.86,Albuquerque International Sunport
+BUF,16824,317.0,1.88,7.12,Buffalo Niagara International Airport
+MBS,1721,67.0,3.89,7.77,MBS International Airport
+AMA,4214,134.0,3.18,7.08,Rick Husband Amarillo International Airport
+ACY,3572,40.0,1.12,9.95,Atlantic City International Airport
+RDD,727,21.0,2.89,6.47,Redding Municipal Airport
+SBP,3133,65.0,2.07,6.95,San Luis Obispo County Regional Airport (McChesney Field)
+ORF,9374,263.0,2.81,9.66,Norfolk International Airport
+KTN,2319,28.0,1.21,2.58,Ketchikan International Airport
+OGG,20627,126.0,0.61,3.53,Kahului Airport
+HPN,7443,279.0,3.75,12.24,Westchester County Airport
+MEI,907,14.0,1.54,7.71,Meridian Regional Airport
+BET,896,16.0,1.79,1.8,Bethel Airport
+ILG,100,5.0,5.0,29.57,Wilmington Airport
+MYR,4831,98.0,2.03,9.68,Myrtle Beach International Airport
+RNO,13011,133.0,1.02,7.93,Reno/Tahoe International Airport
+RKS,690,18.0,2.61,4.67,Rock Springs-Sweetwater County Airport
+PVD,11058,267.0,2.41,7.57,Theodore Francis Green State Airport
+FAI,2183,10.0,0.46,3.41,Fairbanks International Airport
+PBG,281,2.0,0.71,12.08,Plattsburgh International Airport
+BQN,1343,11.0,0.82,12.38,Rafael Hernández Airport
+FSD,5331,154.0,2.89,9.48,Sioux Falls Regional Airport
+ABR,671,8.0,1.19,10.1,Aberdeen Regional Airport
+BRO,2362,97.0,4.11,5.05,Brownsville/South Padre Island International Airport
+BHM,12514,181.0,1.45,9.02,Birmingham-Shuttlesworth International Airport
+ALB,7459,118.0,1.58,6.81,Albany International Airport
+SAV,7542,145.0,1.92,10.8,Savannah/Hilton Head International Airport
+SHV,6099,150.0,2.46,10.21,Shreveport Regional Airport
+AGS,2361,15.0,0.64,8.49,Augusta Regional Airport (Bush Field)
+LEX,5979,170.0,2.84,6.99,Blue Grass Airport
+BRD,589,7.0,1.19,-0.07,Brainerd Lakes Regional Airport
+PSC,2433,29.0,1.19,2.65,Tri-Cities Airport
+LFT,5149,126.0,2.45,7.71,Lafayette Regional Airport
+DHN,1260,17.0,1.35,7.76,Dothan Regional Airport
+GRB,4881,151.0,3.09,4.54,Green Bay-Austin Straubel International Airport
+MGM,3171,54.0,1.7,8.42,Montgomery Regional Airport
+PWM,4681,138.0,2.95,9.37,Portland International Jetport
+MHT,6292,151.0,2.4,7.23,Manchester-Boston Regional Airport
+CAE,5151,94.0,1.82,10.18,Columbia Metropolitan Airport
+DRO,2068,44.0,2.13,6.57,Durango-La Plata County Airport
+MLI,3777,147.0,3.89,8.87,Quad City International Airport
+AVL,2745,61.0,2.22,9.27,Asheville Regional Airport
+VLD,935,8.0,0.86,7.32,Valdosta Regional Airport
+ABY,876,9.0,1.03,8.88,Southwest Georgia Regional Airport
+MOB,5018,96.0,1.91,7.11,Mobile Regional Airport
+GRR,10845,276.0,2.54,7.64,Gerald R. Ford International Airport
+CAK,6100,100.0,1.64,6.12,Akron-Canton Regional Airport
+SIT,1342,9.0,0.67,1.28,Sitka Rocky Gutierrez Airport
+SRQ,3370,39.0,1.16,9.91,Sarasota-Bradenton International Airport
+EVV,3834,120.0,3.13,7.65,Evansville Regional Airport
+CHA,4202,70.0,1.67,8.09,Chattanooga Metropolitan Airport (Lovell Field)
+ERI,746,36.0,4.83,7.88,Erie International Airport
+MLU,2961,73.0,2.47,7.79,Monroe Regional Airport
+OAJ,1136,15.0,1.32,10.27,Albert J. Ellis Airport
+MDT,3285,66.0,2.01,8.33,Harrisburg International Airport
+ABE,2274,39.0,1.72,8.84,Lehigh Valley International Airport
+LNK,2636,68.0,2.58,5.63,Lincoln Airport (Lincoln Municipal)
+CWA,1420,56.0,3.94,5.75,Central Wisconsin Airport
+TTN,2830,51.0,1.8,14.3,Trenton Mercer Airport
+CLL,2311,109.0,4.72,2.87,Easterwood Airport
+CMI,2116,117.0,5.53,7.59,University of Illinois - Willard Airport
+TXK,978,60.0,6.13,4.76,Texarkana Regional Airport (Webb Field)
+COU,1308,64.0,4.89,14.73,Columbia Regional Airport
+INL,574,9.0,1.57,5.33,Falls International Airport
+FAT,7018,67.0,0.95,10.0,Fresno Yosemite International Airport
+MRY,2974,134.0,4.51,7.39,Monterey Regional Airport (Monterey Peninsula Airport)
+LRD,2202,64.0,2.91,4.08,Laredo International Airport
+CPR,1774,29.0,1.63,0.97,Natrona County International Airport
+PAH,666,44.0,6.61,7.87,Barkley Regional Airport
+SMX,664,12.0,1.81,8.84,Santa Maria Public Airport (Capt G. Allan Hancock Field)
+ELM,2051,40.0,1.95,6.38,Elmira/Corning Regional Airport
+RDM,2152,30.0,1.39,4.04,Redmond Municipal Airport (Roberts Field)
+AVP,1359,28.0,2.06,8.96,Wilkes-Barre/Scranton International Airport
+ACT,1612,73.0,4.53,7.26,Waco Regional Airport
+GNV,2683,39.0,1.45,8.62,Gainesville Regional Airport
+CSG,1068,7.0,0.66,5.57,Columbus Metropolitan Airport
+ISN,2542,29.0,1.14,4.28,Sloulin Field International Airport
+FCA,2025,19.0,0.94,1.44,Glacier Park International Airport
+BIL,2866,13.0,0.45,1.48,Billings Logan International Airport
+GPT,3605,76.0,2.11,4.67,Gulfport-Biloxi International Airport
+BZN,3604,39.0,1.08,5.97,Bozeman Yellowstone International Airport (Gallatin Field Airport)
+GTF,1966,14.0,0.71,0.97,Great Falls International Airport
+TRI,1928,21.0,1.09,5.84,Tri-Cities Regional Airport
+GRI,634,23.0,3.63,4.77,Central Nebraska Regional Airport
+HLN,1435,9.0,0.63,0.85,Helena Regional Airport
+PLN,753,21.0,2.79,10.64,Pellston Regional Airport of Emmet County
+STC,83,5.0,6.02,18.69,St. Cloud Regional Airport
+RAP,3265,48.0,1.47,5.43,Rapid City Regional Airport
+SGU,1777,6.0,0.34,3.52,St. George Regional Airport
+BLI,711,3.0,0.42,-0.43,Bellingham International Airport
+SUX,620,29.0,4.68,9.69,Sioux Gateway Airport
+GJT,3179,39.0,1.23,2.6,Grand Junction Regional Airport (Walker Field)
+SUN,956,88.0,9.21,4.35,Friedman Memorial Airport
+HYS,573,15.0,2.62,2.58,Hays Regional Airport
+JAC,3511,54.0,1.54,7.9,Jackson Hole Airport
+ASE,3562,276.0,7.75,17.46,Aspen-Pitkin County Airport
+PIH,654,2.0,0.31,-1.33,Pocatello Regional Airport
+ROA,2282,59.0,2.59,9.92,Roanoke Regional Airport (Woodrum Field)
+DAB,1494,4.0,0.27,5.33,Daytona Beach International Airport
+LBE,1281,36.0,2.81,9.94,Arnold Palmer Regional Airport
+COD,665,12.0,1.8,7.17,Yellowstone Regional Airport
+FLG,1660,50.0,3.01,4.05,Flagstaff Pulliam Airport
+YUM,1877,23.0,1.23,1.23,Yuma International Airport
+EYW,1973,19.0,0.96,6.71,Key West International Airport
+MQT,304,8.0,2.63,9.13,Sawyer International Airport
+STT,4348,49.0,1.13,11.44,Cyril E. King Airport
+EGE,1241,37.0,2.98,15.76,Eagle County Regional Airport
+STX,939,3.0,0.32,7.74,Henry E. Rohlsen Airport
+CDC,573,1.0,0.17,3.16,Cedar City Regional Airport
+SCC,855,18.0,2.11,0.15,Deadhorse Airport (Prudhoe Bay Airport)
+CNY,206,1.0,0.49,-6.06,Canyonlands Field
+BRW,855,27.0,3.16,1.65,Wiley Post-Will Rogers Memorial Airport
+ORH,663,26.0,3.92,5.3,Worcester Regional Airport
+YAK,662,5.0,0.76,-6.29,Yakutat Airport
+GUC,497,25.0,5.03,10.22,Gunnison-Crested Butte Regional Airport
+HDN,703,16.0,2.28,11.33,Yampa Valley Airport (Yampa Valley Regional)
+CDV,662,9.0,1.36,-3.26,Merle K. (Mudhole) Smith Airport
+MMH,156,16.0,10.26,9.92,Mammoth Yosemite Airport
+PPG,107,0.0,0.0,15.1,Pago Pago International Airport (Tafuna Airport)
+ADK,96,7.0,7.29,10.66,Adak Airport
+DLG,77,0.0,0.0,0.56,Dillingham Airport
+12889,12688,28.0,0.22,6.57,12889
+14869,8763,10.0,0.11,1.23,14869
+10299,1234,6.0,0.49,1.13,10299
+11292,18136,33.0,0.18,5.88,11292
+10732,96,0.0,0.0,11.76,10732
+10141,71,1.0,1.41,1.51,10141
+12173,3780,14.0,0.37,1.83,12173
+13930,27652,50.0,0.18,4.79,13930
+12266,13211,92.0,0.7,7.48,12266
+11618,9622,94.0,0.98,8.44,11618
+10721,10164,49.0,0.48,5.14,10721
+13487,10584,16.0,0.15,3.29,13487
+11884,828,2.0,0.24,4.18,11884
+15919,941,7.0,0.74,4.48,15919
+13851,1641,11.0,0.67,3.56,13851
+14783,531,7.0,1.32,2.01,14783
+15016,4314,14.0,0.32,3.76,15016
+14487,62,0.0,0.0,13.66,14487
+10423,4021,142.0,3.53,7.87,10423
+11953,234,0.0,0.0,5.74,11953
+11778,180,5.0,2.78,-0.95,11778
+14100,6094,19.0,0.31,6.01,14100
+15304,5143,11.0,0.21,4.15,15304
+11775,445,2.0,0.45,4.04,11775
+11298,21044,413.0,1.96,6.92,11298
+14122,2131,3.0,0.14,3.57,14122
+11049,223,5.0,2.24,-0.41,11049
+10990,237,1.0,0.42,5.17,10990
+14108,476,2.0,0.42,1.04,14108
+13198,3555,11.0,0.31,3.21,13198
+12206,287,6.0,2.09,6.99,12206
+13495,3663,10.0,0.27,5.1,13495
+15624,415,4.0,0.96,3.69,15624
+10747,204,8.0,3.92,2.42,10747
+12891,124,5.0,4.03,3.57,12891
+13256,238,7.0,2.94,0.12,13256
+10792,1593,8.0,0.5,4.02,10792
+14492,3002,13.0,0.43,3.8,14492
+13127,53,0.0,0.0,-4.79,13127
+10781,659,11.0,1.67,7.9,10781
+12278,698,6.0,0.86,1.95,12278
+11995,598,4.0,0.67,3.86,11995
+13485,838,0.0,0.0,2.16,13485
+11977,489,1.0,0.2,1.6,11977
+14893,3618,16.0,0.44,4.47,14893
+12217,390,0.0,0.0,1.72,12217
+14689,565,1.0,0.18,5.87,14689
+12478,8303,31.0,0.37,7.62,12478
+14814,556,7.0,1.26,4.21,14814
+11308,118,0.0,0.0,5.05,11308
+11066,2188,9.0,0.41,4.24,11066
+10397,32588,31.0,0.1,4.23,10397
+11140,366,6.0,1.64,9.76,11140
+11433,9925,23.0,0.23,4.92,11433
+11697,5812,43.0,0.74,7.33,11697
+12953,8590,125.0,1.46,7.5,12953
+10599,1146,3.0,0.26,6.84,10599
+10620,264,1.0,0.38,-2.86,10620
+10408,260,1.0,0.38,3.25,10408
+15249,279,1.0,0.36,0.82,15249
+12915,198,7.0,3.54,-3.07,12915
+12264,2996,11.0,0.37,6.04,12264
+10140,1816,7.0,0.39,5.96,10140
+13871,1501,7.0,0.47,2.53,13871
+11540,1046,4.0,0.38,5.94,11540
+14576,737,4.0,0.54,4.72,14576
+14489,200,0.0,0.0,-3.37,14489
+11986,928,5.0,0.54,1.43,11986
+13303,5958,14.0,0.23,5.46,13303
+15380,208,0.0,0.0,1.69,15380
+10561,183,0.0,0.0,-0.22,10561
+10431,284,5.0,1.76,8.47,10431
+10980,417,2.0,0.48,4.7,10980
+12197,721,3.0,0.42,6.43,12197
+14098,114,0.0,0.0,5.18,14098
+10577,62,0.0,0.0,4.45,10577
+11150,112,0.0,0.0,5.8,11150
+11617,55,0.0,0.0,3.69,11617
+13795,112,0.0,0.0,9.4,13795
+13029,288,0.0,0.0,-0.68,13029
+11146,224,0.0,0.0,4.5,11146
+11259,5930,46.0,0.78,10.47,11259
+14828,93,0.0,0.0,1.44,14828
+12951,431,7.0,1.62,4.72,12951
+12448,654,7.0,1.07,-0.59,12448
+11193,1919,11.0,0.57,2.44,11193
+14986,305,1.0,0.33,7.89,14986
+12992,1048,10.0,0.95,3.93,12992
+11823,511,0.0,0.0,0.08,11823
+11980,57,1.0,1.75,-3.91,11980
+10158,248,1.0,0.4,-0.08,10158
+11109,610,2.0,0.33,6.51,11109
+11076,62,2.0,3.23,-3.58,11076
+14543,57,0.0,0.0,-2.21,14543
+12335,58,1.0,1.72,-2.53,12335
+10157,122,3.0,2.46,12.24,10157
+12884,222,2.0,0.9,-1.78,12884
+14633,185,0.0,0.0,3.86,14633
+15048,57,0.0,0.0,-4.49,15048
+10268,57,0.0,0.0,-5.98,10268
+12389,221,1.0,0.45,0.16,12389
+14696,415,0.0,0.0,7.63,14696
+12758,967,0.0,0.0,0.14,12758
+10469,121,1.0,0.83,-1.26,10469
+11413,178,1.0,0.56,9.93,11413
+13076,166,1.0,0.6,7.27,13076
+14006,62,2.0,3.23,-2.93,14006
+15401,88,6.0,6.82,10.0,15401
+13230,285,0.0,0.0,0.94,13230
+12016,31,2.0,6.45,-0.9,12016
+11274,87,0.0,0.0,-1.51,11274
+12519,75,0.0,0.0,-8.25,12519
+10779,62,1.0,1.61,-5.64,10779
+14150,62,0.0,0.0,1.56,14150
+14794,203,0.0,0.0,2.5,14794
+14908,3542,13.0,0.37,3.83,14908
+12007,88,0.0,0.0,0.42,12007
+14588,92,4.0,4.35,4.56,14588
+13061,203,5.0,2.46,2.42,13061
+12954,774,2.0,0.26,4.84,12954
+12898,117,2.0,1.71,5.45,12898
+11695,158,2.0,1.27,10.67,11695
+14113,57,0.0,0.0,-6.65,14113
+11624,151,0.0,0.0,-2.81,11624
+12129,84,1.0,1.19,13.43,12129
+15070,62,1.0,1.61,3.23,15070
+14520,88,2.0,2.27,-2.93,14520
+13184,142,2.0,1.41,4.61,13184
+11252,119,0.0,0.0,-1.28,11252
+11898,90,0.0,0.0,-0.5,11898
+15024,237,0.0,0.0,1.45,15024
+10581,27,0.0,0.0,20.11,10581
+13970,62,1.0,1.61,9.64,13970
+12255,53,0.0,0.0,-3.79,12255
+10333,53,3.0,5.66,-1.4,10333
+15841,62,2.0,3.23,8.47,15841
+13344,62,0.0,0.0,0.48,13344
+13933,62,3.0,4.84,4.58,13933
+15991,62,0.0,0.0,-3.73,15991
+10754,81,1.0,1.23,0.26,10754
+11097,31,1.0,3.23,4.23,11097
+10154,28,0.0,0.0,22.86,10154
+10926,62,0.0,0.0,-5.48,10926
+13541,11,0.0,0.0,1.91,13541
+10170,31,3.0,9.68,-1.86,10170
+15497,14,0.0,0.0,0.93,15497
+12265,22,0.0,0.0,2.77,12265
+14222,9,0.0,0.0,89.11,14222

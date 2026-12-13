@@ -1,0 +1,18 @@
+{
+  "name": "slicer_airline",
+  "position": {
+    "x": 20,
+    "y": 145,
+    "z": 1000,
+    "height": 65,
+    "width": 300
+  },
+  "visual": {
+    "visualType": "slicer",
+    "title": "Airline Slicer",
+    "queryBinding": {
+      "entity": "airline_dimension",
+      "property": "airline_name"
+    }
+  }
+}

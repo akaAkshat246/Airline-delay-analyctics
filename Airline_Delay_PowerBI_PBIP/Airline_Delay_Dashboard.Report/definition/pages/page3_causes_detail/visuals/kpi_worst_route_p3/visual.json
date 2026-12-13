@@ -1,0 +1,18 @@
+{
+  "name": "kpi_worst_route_p3",
+  "position": {
+    "x": 980,
+    "y": 20,
+    "z": 1000,
+    "height": 110,
+    "width": 280
+  },
+  "visual": {
+    "visualType": "card",
+    "title": "Worst Route Delay",
+    "queryBinding": {
+      "entity": "airline_month_summary",
+      "property": "Worst Route Delay"
+    }
+  }
+}

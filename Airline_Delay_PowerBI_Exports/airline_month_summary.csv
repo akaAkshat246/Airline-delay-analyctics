@@ -1,0 +1,163 @@
+airline_code,year,month,total_flights,cancelled_flights,cancellation_rate_pct,avg_departure_delay_min,avg_arrival_delay_min,airline_name
+AA,2015,1,44059,900.0,2.04,10.59,6.96,American Airlines Inc.
+AA,2015,2,39835,2554.0,6.41,10.13,7.53,American Airlines Inc.
+AA,2015,3,45966,1428.0,3.11,11.07,6.69,American Airlines Inc.
+AA,2015,4,44770,354.0,0.79,10.53,4.93,American Airlines Inc.
+AA,2015,5,44710,884.0,1.98,11.03,5.17,American Airlines Inc.
+AA,2015,6,44360,539.0,1.22,14.13,8.19,American Airlines Inc.
+AA,2015,7,81434,562.0,0.69,9.7,3.87,American Airlines Inc.
+AA,2015,8,79748,790.0,0.99,9.33,3.19,American Airlines Inc.
+AA,2015,9,73379,353.0,0.48,4.96,-1.43,American Airlines Inc.
+AA,2015,10,77290,725.0,0.94,5.3,-0.58,American Airlines Inc.
+AA,2015,11,73871,552.0,0.75,6.43,0.77,American Airlines Inc.
+AA,2015,12,76562,1278.0,1.67,9.03,4.15,American Airlines Inc.
+AS,2015,1,13257,64.0,0.48,3.17,-0.32,Alaska Airlines Inc.
+AS,2015,2,12194,113.0,0.93,2.7,-0.78,Alaska Airlines Inc.
+AS,2015,3,14276,39.0,0.27,3.06,-0.54,Alaska Airlines Inc.
+AS,2015,4,13974,65.0,0.47,0.0,-3.01,Alaska Airlines Inc.
+AS,2015,5,14682,45.0,0.31,-0.2,-1.72,Alaska Airlines Inc.
+AS,2015,6,15075,60.0,0.4,1.93,-0.22,Alaska Airlines Inc.
+AS,2015,7,15821,49.0,0.31,2.56,0.38,Alaska Airlines Inc.
+AS,2015,8,16095,36.0,0.22,3.67,2.5,Alaska Airlines Inc.
+AS,2015,9,14271,26.0,0.18,0.23,-1.81,Alaska Airlines Inc.
+AS,2015,10,14467,33.0,0.23,-0.11,-2.99,Alaska Airlines Inc.
+AS,2015,11,13950,46.0,0.33,1.7,-1.92,Alaska Airlines Inc.
+AS,2015,12,14459,93.0,0.64,2.55,-1.85,Alaska Airlines Inc.
+B6,2015,1,21623,1102.0,5.1,10.01,7.35,JetBlue Airways
+B6,2015,2,19751,1296.0,6.56,19.6,18.66,JetBlue Airways
+B6,2015,3,22590,458.0,2.03,15.17,10.74,JetBlue Airways
+B6,2015,4,22020,139.0,0.63,8.32,2.78,JetBlue Airways
+B6,2015,5,22565,172.0,0.76,7.02,-0.71,JetBlue Airways
+B6,2015,6,22558,231.0,1.02,11.42,5.05,JetBlue Airways
+B6,2015,7,24029,225.0,0.94,11.28,5.84,JetBlue Airways
+B6,2015,8,23826,255.0,1.07,14.57,9.28,JetBlue Airways
+B6,2015,9,21133,90.0,0.43,7.78,3.54,JetBlue Airways
+B6,2015,10,21913,130.0,0.59,8.03,3.68,JetBlue Airways
+B6,2015,11,21697,112.0,0.52,7.11,1.42,JetBlue Airways
+B6,2015,12,23343,66.0,0.28,18.07,13.84,JetBlue Airways
+DL,2015,1,64421,678.0,1.05,5.9,-2.04,Delta Air Lines Inc.
+DL,2015,2,60884,1696.0,2.79,12.13,5.61,Delta Air Lines Inc.
+DL,2015,3,74166,524.0,0.71,8.42,2.08,Delta Air Lines Inc.
+DL,2015,4,72170,147.0,0.2,6.22,0.08,Delta Air Lines Inc.
+DL,2015,5,74815,143.0,0.19,7.48,0.15,Delta Air Lines Inc.
+DL,2015,6,77255,239.0,0.31,10.88,4.42,Delta Air Lines Inc.
+DL,2015,7,80741,106.0,0.13,8.27,1.2,Delta Air Lines Inc.
+DL,2015,8,80947,69.0,0.09,7.74,0.65,Delta Air Lines Inc.
+DL,2015,9,72063,6.0,0.01,3.51,-3.7,Delta Air Lines Inc.
+DL,2015,10,75552,17.0,0.02,3.2,-5.01,Delta Air Lines Inc.
+DL,2015,11,72228,14.0,0.02,4.54,-3.18,Delta Air Lines Inc.
+DL,2015,12,70639,185.0,0.26,10.51,2.5,Delta Air Lines Inc.
+EV,2015,1,49925,1702.0,3.41,9.73,8.54,Atlantic Southeast Airlines
+EV,2015,2,45138,3002.0,6.65,11.16,10.42,Atlantic Southeast Airlines
+EV,2015,3,54190,2135.0,3.94,8.85,6.73,Atlantic Southeast Airlines
+EV,2015,4,49296,929.0,1.88,6.7,4.82,Atlantic Southeast Airlines
+EV,2015,5,49213,1041.0,2.12,10.01,7.72,Atlantic Southeast Airlines
+EV,2015,6,49119,1742.0,3.55,15.15,13.95,Atlantic Southeast Airlines
+EV,2015,7,50381,909.0,1.8,9.03,6.93,Atlantic Southeast Airlines
+EV,2015,8,48554,728.0,1.5,7.76,5.15,Atlantic Southeast Airlines
+EV,2015,9,43721,266.0,0.61,3.56,0.85,Atlantic Southeast Airlines
+EV,2015,10,45728,477.0,1.04,4.62,2.3,Atlantic Southeast Airlines
+EV,2015,11,42572,783.0,1.84,7.11,4.42,Atlantic Southeast Airlines
+EV,2015,12,44140,1517.0,3.44,9.88,6.69,Atlantic Southeast Airlines
+F9,2015,1,6829,89.0,1.3,17.89,18.36,Frontier Airlines Inc.
+F9,2015,2,5809,108.0,1.86,25.65,27.42,Frontier Airlines Inc.
+F9,2015,3,6950,61.0,0.88,19.96,20.07,Frontier Airlines Inc.
+F9,2015,4,7148,38.0,0.53,11.61,12.64,Frontier Airlines Inc.
+F9,2015,5,8118,25.0,0.31,11.23,13.01,Frontier Airlines Inc.
+F9,2015,6,7893,54.0,0.68,19.05,19.71,Frontier Airlines Inc.
+F9,2015,7,8090,33.0,0.41,13.84,14.46,Frontier Airlines Inc.
+F9,2015,8,8142,26.0,0.32,8.85,9.18,Frontier Airlines Inc.
+F9,2015,9,7873,21.0,0.27,5.1,0.98,Frontier Airlines Inc.
+F9,2015,10,8101,12.0,0.15,4.03,0.08,Frontier Airlines Inc.
+F9,2015,11,7763,36.0,0.46,11.63,11.16,Frontier Airlines Inc.
+F9,2015,12,8120,85.0,1.05,16.05,9.35,Frontier Airlines Inc.
+HA,2015,1,6440,26.0,0.4,1.31,3.51,Hawaiian Airlines Inc.
+HA,2015,2,5779,3.0,0.05,2.58,6.03,Hawaiian Airlines Inc.
+HA,2015,3,6313,13.0,0.21,0.83,3.47,Hawaiian Airlines Inc.
+HA,2015,4,6093,11.0,0.18,-2.22,0.01,Hawaiian Airlines Inc.
+HA,2015,5,6434,7.0,0.11,-1.35,0.83,Hawaiian Airlines Inc.
+HA,2015,6,6677,10.0,0.15,-1.22,0.88,Hawaiian Airlines Inc.
+HA,2015,7,6955,11.0,0.16,0.71,2.0,Hawaiian Airlines Inc.
+HA,2015,8,6901,44.0,0.64,4.82,7.45,Hawaiian Airlines Inc.
+HA,2015,9,6154,24.0,0.39,2.07,3.7,Hawaiian Airlines Inc.
+HA,2015,10,6242,12.0,0.19,0.17,0.47,Hawaiian Airlines Inc.
+HA,2015,11,6024,5.0,0.08,-1.72,-2.72,Hawaiian Airlines Inc.
+HA,2015,12,6260,5.0,0.08,-0.45,-1.71,Hawaiian Airlines Inc.
+MQ,2015,1,29900,2288.0,7.65,16.0,18.16,American Eagle Airlines Inc.
+MQ,2015,2,26940,3887.0,14.43,18.34,21.3,American Eagle Airlines Inc.
+MQ,2015,3,28146,2031.0,7.22,12.16,11.02,American Eagle Airlines Inc.
+MQ,2015,4,25695,858.0,3.34,8.79,5.13,American Eagle Airlines Inc.
+MQ,2015,5,25431,947.0,3.72,9.5,5.47,American Eagle Airlines Inc.
+MQ,2015,6,25407,1326.0,5.22,13.03,9.64,American Eagle Airlines Inc.
+MQ,2015,7,24750,634.0,2.56,9.01,3.98,American Eagle Airlines Inc.
+MQ,2015,8,23881,703.0,2.94,8.19,1.9,American Eagle Airlines Inc.
+MQ,2015,9,21202,368.0,1.74,4.55,-2.17,American Eagle Airlines Inc.
+MQ,2015,10,21982,273.0,1.24,3.41,-3.74,American Eagle Airlines Inc.
+MQ,2015,11,20305,905.0,4.46,7.03,0.22,American Eagle Airlines Inc.
+MQ,2015,12,20993,805.0,3.83,7.0,0.66,American Eagle Airlines Inc.
+NK,2015,1,8743,98.0,1.12,13.12,11.4,Spirit Air Lines
+NK,2015,2,8089,266.0,3.29,16.88,16.47,Spirit Air Lines
+NK,2015,3,9400,139.0,1.48,12.61,10.04,Spirit Air Lines
+NK,2015,4,9496,64.0,0.67,9.9,8.77,Spirit Air Lines
+NK,2015,5,10051,225.0,2.24,23.52,22.4,Spirit Air Lines
+NK,2015,6,9826,479.0,4.87,36.1,35.56,Spirit Air Lines
+NK,2015,7,10351,131.0,1.27,16.36,14.35,Spirit Air Lines
+NK,2015,8,10432,186.0,1.78,22.24,20.52,Spirit Air Lines
+NK,2015,9,9948,68.0,0.68,9.67,8.0,Spirit Air Lines
+NK,2015,10,10208,61.0,0.6,8.28,6.81,Spirit Air Lines
+NK,2015,11,10164,105.0,1.03,8.62,7.54,Spirit Air Lines
+NK,2015,12,10671,182.0,1.71,14.32,12.73,Spirit Air Lines
+OO,2015,1,48114,1262.0,2.62,12.11,10.89,Skywest Airlines Inc.
+OO,2015,2,43989,1403.0,3.19,10.92,9.59,Skywest Airlines Inc.
+OO,2015,3,50078,544.0,1.09,5.83,3.18,Skywest Airlines Inc.
+OO,2015,4,49329,714.0,1.45,5.31,3.22,Skywest Airlines Inc.
+OO,2015,5,49864,619.0,1.24,6.0,4.14,Skywest Airlines Inc.
+OO,2015,6,50307,1108.0,2.2,10.13,8.34,Skywest Airlines Inc.
+OO,2015,7,52627,821.0,1.56,8.82,6.79,Skywest Airlines Inc.
+OO,2015,8,52730,794.0,1.51,7.72,5.61,Skywest Airlines Inc.
+OO,2015,9,47625,352.0,0.74,3.85,1.53,Skywest Airlines Inc.
+OO,2015,10,48808,241.0,0.49,3.65,1.75,Skywest Airlines Inc.
+OO,2015,11,47292,707.0,1.49,6.77,4.93,Skywest Airlines Inc.
+OO,2015,12,47590,1395.0,2.93,12.72,10.95,Skywest Airlines Inc.
+UA,2015,1,38395,967.0,2.52,13.94,6.35,United Air Lines Inc.
+UA,2015,2,36235,1006.0,2.78,14.86,7.26,United Air Lines Inc.
+UA,2015,3,43603,641.0,1.47,13.87,4.89,United Air Lines Inc.
+UA,2015,4,41342,370.0,0.89,12.87,4.38,United Air Lines Inc.
+UA,2015,5,44411,348.0,0.78,14.63,6.83,United Air Lines Inc.
+UA,2015,6,46084,1105.0,2.4,24.32,16.93,United Air Lines Inc.
+UA,2015,7,46478,468.0,1.01,19.36,10.26,United Air Lines Inc.
+UA,2015,8,45413,341.0,0.75,14.26,5.01,United Air Lines Inc.
+UA,2015,9,41778,106.0,0.25,7.43,-1.79,United Air Lines Inc.
+UA,2015,10,45894,128.0,0.28,7.37,-2.46,United Air Lines Inc.
+UA,2015,11,42647,307.0,0.72,11.23,0.28,United Air Lines Inc.
+UA,2015,12,43443,786.0,1.81,17.78,7.01,United Air Lines Inc.
+US,2015,1,33489,959.0,2.86,5.19,3.11,US Airways Inc.
+US,2015,2,30153,1574.0,5.22,9.07,7.11,US Airways Inc.
+US,2015,3,34516,784.0,2.27,5.92,3.33,US Airways Inc.
+US,2015,4,32496,196.0,0.6,4.5,2.66,US Airways Inc.
+US,2015,5,33761,232.0,0.69,4.02,0.68,US Airways Inc.
+US,2015,6,34300,322.0,0.94,8.27,5.77,US Airways Inc.
+VX,2015,1,4731,80.0,1.69,6.91,1.42,Virgin America
+VX,2015,2,4223,155.0,3.67,12.47,7.78,Virgin America
+VX,2015,3,4873,57.0,1.17,10.59,5.35,Virgin America
+VX,2015,4,4915,14.0,0.28,5.65,1.0,Virgin America
+VX,2015,5,5236,30.0,0.57,10.71,7.1,Virgin America
+VX,2015,6,5260,21.0,0.4,8.69,5.78,Virgin America
+VX,2015,7,5411,18.0,0.33,9.72,7.14,Virgin America
+VX,2015,8,5688,24.0,0.42,8.88,5.11,Virgin America
+VX,2015,9,5154,11.0,0.21,3.29,0.07,Virgin America
+VX,2015,10,5464,23.0,0.42,7.08,2.25,Virgin America
+VX,2015,11,5414,57.0,1.05,5.75,0.12,Virgin America
+VX,2015,12,5534,44.0,0.8,18.36,13.5,Virgin America
+WN,2015,1,100042,1767.0,1.77,9.5,3.39,Southwest Airlines Co.
+WN,2015,2,90172,3454.0,3.83,9.84,3.5,Southwest Airlines Co.
+WN,2015,3,109245,2148.0,1.97,10.12,3.26,Southwest Airlines Co.
+WN,2015,4,106407,621.0,0.58,8.81,3.0,Southwest Airlines Co.
+WN,2015,5,107702,976.0,0.91,11.92,5.68,Southwest Airlines Co.
+WN,2015,6,109776,1884.0,1.72,16.02,10.74,Southwest Airlines Co.
+WN,2015,7,113650,839.0,0.74,15.61,10.5,Southwest Airlines Co.
+WN,2015,8,108179,1056.0,0.98,11.73,5.53,Southwest Airlines Co.
+WN,2015,9,100645,384.0,0.38,5.38,-1.34,Southwest Airlines Co.
+WN,2015,10,104516,322.0,0.31,6.05,-0.69,Southwest Airlines Co.
+WN,2015,11,104045,970.0,0.93,7.86,1.0,Southwest Airlines Co.
+WN,2015,12,107476,1622.0,1.51,12.92,6.72,Southwest Airlines Co.

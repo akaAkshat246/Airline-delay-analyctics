@@ -1,0 +1,2 @@
+/// Local folder containing extracted CSV files from Project_17_Airline_Delay_PowerBI_Exports-v2.zip
+expression CsvFolderPath = "C:\Project17_Exports" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]

@@ -1,0 +1,18 @@
+{
+  "name": "kpi_total_flights",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 1000,
+    "height": 110,
+    "width": 230
+  },
+  "visual": {
+    "visualType": "card",
+    "title": "Total Flights",
+    "queryBinding": {
+      "entity": "airline_month_summary",
+      "property": "Total Flights"
+    }
+  }
+}
